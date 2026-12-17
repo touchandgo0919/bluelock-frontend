@@ -178,8 +178,8 @@ export function SettingsPanel({
           value={draft.lockMode}
           onChange={(e) => patchDraft({ lockMode: e.target.value as LockMode })}
         >
-          <option value="disconnect_only">{t("严格断连模式（仅彻底断连锁屏）", "Strict Disconnect (Zero False Positives)")}</option>
-          <option value="rssi_proximity">{t("近距信号模式（RSSI 离身即锁）", "RSSI Proximity (Walk-Away Lock)")}</option>
+          <option value="rssi_proximity">{t("近距信号模式（RSSI 离身即锁 · 默认）", "RSSI Proximity (Walk-Away Lock · Default)")}</option>
+          <option value="disconnect_only">{t("严格断连模式（仅彻底断连锁屏）", "Strict Disconnect (Disconnect Only)")}</option>
         </select>
       </div>
 
