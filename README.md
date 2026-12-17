@@ -1,4 +1,4 @@
-# blue-frontend
+# bluelock-frontend
 
 React 19 + TypeScript + Vite web control center for **BlueLock** (iPhone Bluetooth Proximity Screen Lock for macOS & Windows).
 
