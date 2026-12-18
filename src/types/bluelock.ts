@@ -77,6 +77,7 @@ export interface Config {
   heartbeatMissLimit: number;
   lockOnlyAfterConnected: boolean;
   lockOnHostBtOff: boolean;
+  sleepDisplayOnLock: boolean;
   dryRun: boolean;
   launchAtLogin: boolean;
   language?: "zh" | "en";

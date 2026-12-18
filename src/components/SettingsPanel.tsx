@@ -355,6 +355,25 @@ export function SettingsPanel({
 
       <div className="field-row">
         <div>
+          <div style={{ fontWeight: 600, fontSize: 13.5 }}>
+            {t("锁屏后立即熄灭屏幕（等效锁屏按 Esc）", "Turn Off Display Immediately After Locking")}
+          </div>
+          <div className="muted" style={{ fontSize: 12 }}>
+            {t(
+              "锁屏 0.8 秒后自动关闭显示器（macOS 调 pmset displaysleepnow / Windows 发熄屏指令），不断网、不休眠后台任务",
+              "Powers off the display 0.8s after locking without suspending background apps or network"
+            )}
+          </div>
+        </div>
+        <button
+          type="button"
+          className={`switch ${draft.sleepDisplayOnLock ? "on" : ""}`}
+          onClick={() => patchDraft({ sleepDisplayOnLock: !draft.sleepDisplayOnLock })}
+        />
+      </div>
+
+      <div className="field-row">
+        <div>
           <div style={{ fontWeight: 600, fontSize: 13.5 }}>{t("演练模式（Dry-Run）", "Dry-Run Mode")}</div>
           <div className="muted" style={{ fontSize: 12 }}>
             {t("开启后仅模拟并记录日志，不实际锁定系统；校准满意后关闭即可立即生效", "Simulates locks without locking OS — disable when ready for live locking")}
